@@ -1,0 +1,14 @@
+C:\Users\Hp\OneDrive\Tugas Pertemuan 10\obj\Debug\net10.0\Tugas Pertemuan 10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\OneDrive\Tugas Pertemuan 10\obj\Debug\net10.0\Tugas Pertemuan 10.AssemblyInfoInputs.cache
+C:\Users\Hp\OneDrive\Tugas Pertemuan 10\obj\Debug\net10.0\Tugas Pertemuan 10.AssemblyInfo.cs
+C:\Users\Hp\OneDrive\Tugas Pertemuan 10\obj\Debug\net10.0\Tugas Pertemuan 10.csproj.CoreCompileInputs.cache
+c:\Users\Hp\OneDrive\Tugas Pertemuan 10\bin\Debug\net10.0\Tugas Pertemuan 10.exe
+c:\Users\Hp\OneDrive\Tugas Pertemuan 10\bin\Debug\net10.0\Tugas Pertemuan 10.deps.json
+c:\Users\Hp\OneDrive\Tugas Pertemuan 10\bin\Debug\net10.0\Tugas Pertemuan 10.runtimeconfig.json
+c:\Users\Hp\OneDrive\Tugas Pertemuan 10\bin\Debug\net10.0\Tugas Pertemuan 10.dll
+c:\Users\Hp\OneDrive\Tugas Pertemuan 10\bin\Debug\net10.0\Tugas Pertemuan 10.pdb
+c:\Users\Hp\OneDrive\Tugas Pertemuan 10\obj\Debug\net10.0\Tugas Pertemuan 10.dll
+c:\Users\Hp\OneDrive\Tugas Pertemuan 10\obj\Debug\net10.0\refint\Tugas Pertemuan 10.dll
+c:\Users\Hp\OneDrive\Tugas Pertemuan 10\obj\Debug\net10.0\Tugas Pertemuan 10.pdb
+c:\Users\Hp\OneDrive\Tugas Pertemuan 10\obj\Debug\net10.0\Tugas Pertemuan 10.genruntimeconfig.cache
+c:\Users\Hp\OneDrive\Tugas Pertemuan 10\obj\Debug\net10.0\ref\Tugas Pertemuan 10.dll
